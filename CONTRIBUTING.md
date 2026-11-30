@@ -45,7 +45,7 @@ When creating an issue:
 
 ## Code review
 
-All pull requests require approval from two reviewers before merging. Reviewers will provide feedback, and authors are expected to address comments or discuss concerns.
+All pull requests require approval from a reviewer before merging. Reviewers will provide feedback, and authors are expected to address comments or discuss concerns.
 
 ## Becoming a collaborator
 
